@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía Universitaria | Trámites y Bienestar</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="logo">PG</div><div><h1>Guía Universitaria</h1><p>Trámites, certificados y bienestar estudiantil</p></div></header>
+<main>
+<section class="card">
+<span class="tag">Politécnico Grancolombiano · Propuesta de orientación</span>
+<h2>Encuentra una ruta para tu trámite</h2>
+<p>Selecciona una categoría y consulta una guía básica.</p>
+</section>
+<section class="card">
+<h2>Consultar trámite o certificado</h2>
+<label for="categoria">1. ¿Qué necesitas hacer?</label>
+<select id="categoria"><option value="">Selecciona una categoría</option>
+<option value="academico">Trámites académicos</option><option value="certificados">Certificados y constancias</option>
+<option value="financiero">Trámites financieros</option><option value="bienestar">Bienestar estudiantil</option>
+<option value="plataformas">Plataformas y soporte</option></select>
+<label for="tramite">2. Selecciona el trámite</label><select id="tramite" disabled><option>Primero selecciona una categoría</option></select>
+<button id="consultarBtn">Ver ruta sugerida</button><p id="mensaje" class="message" role="status"></p>
+</section>
+<section id="resultado" class="card" hidden aria-live="polite">
+<h2 id="tituloResultado"></h2><p id="descripcionResultado"></p>
+<div class="grid">
+<div class="info"><h3>¿Dónde consultar?</h3><p id="canalResultado"></p></div>
+<div class="info"><h3>Qué puedes preparar</h3><p id="requisitosResultado"></p></div>
+<div class="info"><h3>Pasos sugeridos</h3><ol id="pasosResultado"></ol></div>
+<div class="info"><h3>Tiempo estimado</h3><p id="tiempoResultado"></p></div>
+</div><p id="notaResultado" class="notice"></p><button id="guardarBtn" class="secondary">Guardar en mi historial local</button>
+</section>
+<section class="card"><div class="history"><div><h2>Mi historial de consultas</h2><p>Se guarda solamente en este navegador.</p></div><button id="limpiarBtn" class="secondary">Borrar historial</button></div><ul id="historial"><li>Aún no has guardado consultas.</li></ul></section>
+</main><script src="script.js"></script></body></html>
